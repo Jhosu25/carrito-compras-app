@@ -10,5 +10,13 @@ export const styles = StyleSheet.create({
     textDescription:{
         fontSize: 15,
         paddingVertical: 10
+    },
+    containerForm:{
+        marginVertical: 10
+    },
+    icon:{
+        position: 'absolute',
+        bottom:10,
+        right:10
     }
 })
